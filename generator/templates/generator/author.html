@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <!-- <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
+        integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous" />
+    <link
+        href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,300i,400,400i,600|Montserrat:300,300i,400,400i,500,500i,600,600i,700|Ubuntu:300,300i,400,400i,500,500i,700"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" /> -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+          }
+          
+          .container {
+            width: 100%;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.6)),
+              url(https://1.bp.blogspot.com/__iQioQ8yx0k/S-tbTaSKrUI/AAAAAAAAAMs/S8g1d5-OaU8/s1600/spring-wallpaper-1440x900-0912087.jpg) center no-repeat;
+            background-size: cover;
+          }
+          
+          .card-wrapper {
+            width: 80%;
+            display: flex;
+            justify-content: space-evenly;
+            position: relative;
+            left: 50%;
+            transform: translateX(-50%);
+          }
+          .card {
+            width: 280px;
+            background-color: #eee;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+            transition: transform 0.5s;
+          }
+          /* increase elements inside card */
+          .card:hover {
+            transform: scale(1.1);
+          }
+          .image-top {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            clip-path: polygon(0 0, 100% 0, 100% 79%, 0% 100%);
+          }
+          
+          .profile-image {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-top: -110px;
+            z-index: 10;
+            border: 8px solid #eee;
+          }
+          
+          .card h1 {
+            font-family: "Ubuntu", sans-serif;
+            font-size: 22px;
+            color: #555;
+            margin: 10px;
+          }
+          
+          .job {
+            font-family: "Monserrat", sans-serif;
+            color: #777;
+            font-weight: 300;
+          }
+          .about-me {
+            font-family: "Josefin Sans", sans-serif;
+            font-size: 14px;
+            width: 90%;
+            margin: 15px 0;
+            font-style: italic;
+            color: #444;
+            text-align: center;
+          }
+          
+          .card button {
+            width: 120px;
+            padding: 7px;
+            margin: 10px 0;
+            background-color: tomato;
+            border: none;
+            outline: none;
+            border-radius: 25px;
+            font-family: "Josefin Sans", sans-serif;
+            color: #eee;
+            box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.4);
+          }
+          .card:hover button {
+            animation: buttonRotation 2s 0.5s linear; 
+          }
+          
+          .social-icons {
+            width: 150px;
+            list-style: none;
+            display: flex;
+            justify-content: space-evenly;
+            margin: 10px 0 20px 0;
+            border-top: 1px solid #999;
+            padding-top: 20px;
+          }
+          
+          @media (max-width: 1300px) {
+            .heading {
+              font-size: 65px;
+              width: 80%;
+            }
+            .card-wrapper {
+              width: 100%;
+            }
+            .image-top {
+              height: 200px;
+            }
+          }
+          
+          @media (max-width: 1000px) {
+            .container {
+              height: 100%;
+            }
+            .heading {
+              width: 90%;
+            }
+            .card-wrapper {
+              flex-wrap: wrap;
+              padding: 300px 0 200px 0;
+            }
+            .card {
+              margin: 0 30px 50px 30px;
+            }
+          }
+          
+          @media (max-width: 700px) {
+            .heading {
+              font-size: 50px;
+            }
+            .heading::after {
+              height: 40px;
+            }
+          }
+          
+          @media (max-width: 450px) {
+            .heading {
+              font-size: 40px;
+            }
+            .heading::after {
+              height: 33px;
+            }
+            .cards-wrapper {
+              padding: 250px 0 150px 0;
+            }
+          }
+    </style>
+    
+
+
+    <title>Profile Cards</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card-wrapper">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTcpdKi8lqo15N-cMySn_rCqh2FN00YrJIA8A&usqp=CAU"
+                    alt="" class="image-top" />
+                <img src="https://i.pinimg.com/736x/9a/63/81/9a6381c78f643698f075114f7257b500.jpg" alt=""
+                    class="profile-image" />
+                <h1 class="fullname">шамиль Такаев</h1>
+                <p class="job">Непонятно</p>
+                <p class="about-me">
+                    Пока информации нет, но она появится со временем
+                </p>
+                <button type="button"><a href="{% url 'home' %}" style="text-decoration: none; color: white">На главную страницу</a></button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
